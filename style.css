@@ -1,0 +1,40 @@
+body {
+    color: azure
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+p {
+    font-size: 20px;
+
+}
+
+.bg-1 {
+    background-color: rgb(24, 24, 24);
+    color: whitesmoke;
+
+}
+
+.container-fluid {
+    margin-top: 50px;
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+.bg-2 {
+    background-color: rgb(24, 24, 24);
+    color: whitesmoke;
+
+}
+
+.bg-3 {
+    background-color: rgb(192, 142, 62);
+    color: rgb(65, 57, 29);
+}
+
+img{
+    height:300px;
+    padding: 30px;
+}
